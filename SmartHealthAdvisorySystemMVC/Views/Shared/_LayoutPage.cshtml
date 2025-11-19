@@ -1,0 +1,260 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta charset="UTF-8" />
+    <meta name="keywords" content="Smart Health" />
+    <script type="text/javascript">
+		addEventListener("load", function () {
+			setTimeout(hideURLbar, 0);
+		}, false);
+
+		function hideURLbar() {
+			window.scrollTo(0, 1);
+		}
+    </script>
+    <!--// Meta tag Keywords -->
+    <!-- Custom-Files -->
+    <link rel="stylesheet" href="../Content/css/bootstrap.css">
+    <!-- Bootstrap-Core-CSS -->
+    <link rel="stylesheet" href="../Content/css/style.css" type="text/css" media="all" />
+    <!-- Style-CSS -->
+    <link rel="stylesheet" href="../Content/css/fontawesome-all.css"/>
+    <!-- Font-Awesome-Icons-CSS -->
+    <!-- //Custom-Files -->
+    <!-- Web-Fonts -->
+    <link href="//fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese"
+          rel="stylesheet"/>
+    <link href="//fonts.googleapis.com/css?family=Roboto+Condensed:300,300i,400,400i,700,700i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese"
+          rel="stylesheet"/>
+
+</head>
+<body>
+
+    <header>
+        <!-- top-bar -->
+        <div class="top-bar py-3">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7 top-social-agile">
+                        <div class="row">
+                            <!-- social icons -->
+                            <ul class="col-lg-4 col-6 top-right-info text-center">
+                                <li>
+                                    <a href="#">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </li>
+                                <li class="mx-3">
+                                    <a href="#">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </li>
+                                <li class="ml-3">
+                                    <a href="#">
+                                        <i class="fab fa-pinterest-p"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                            <!-- //social icons -->
+                            <div class="col-6 header-top_w3layouts pl-3 text-lg-left text-center">
+                                <p class="text-white">
+                                    <i class="fas fa-map-marker-alt mr-2"></i>Sector 5, Ahemadabad City, INDIA.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 top-social-agile text-lg-right text-center">
+                        <div class="row">
+                            <div class="col-lg-7 col-6 top-w3layouts">
+                                <p class="text-white">
+                                    <i class="far fa-envelope-open mr-2"></i>
+                                    <a href="#" class="text-white">smarthealth@gmail.com</a>
+                                </p>
+                            </div>
+                            <div class="col-lg-5 col-6 header-w3layouts pl-4 text-lg-left">
+                                <p class="text-white">
+                                    <i class="fas fa-phone mr-2"></i>+91 9998887776
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- //top-bar -->
+    <!-- header 2 -->
+    <div id="home">
+        <!-- navigation -->
+        <div class="main-top py-1">
+            <nav class="navbar navbar-expand-lg navbar-light fixed-navi">
+                <div class="container">
+                    <!-- logo -->
+                    <h1>
+                        <a class="navbar-brand font-weight-bold font-italic" href="index.html">
+                            <span>S</span>HA
+                            <i class="fas fa-syringe"></i>
+                        </a>
+                    </h1>
+                    <!-- //logo -->
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse text-center" id="navbarSupportedContent">
+                        <ul class="navbar-nav ml-lg-auto">
+                            <li class="nav-item active mt-lg-0 mt-3">
+                                <a class="nav-link">
+                                    @Html.ActionLink("Home", "Index", "Home")
+                                    <span class="sr-only">(current)</span>
+                                </a>
+                            </li>
+                            <li class="nav-item mx-lg-4 my-lg-0 my-3">
+                                <a class="nav-link">@Html.ActionLink("About", "About", "Home")</a>
+                            </li>
+                           
+                            <li class="nav-item mx-lg-4 my-lg-0 my-3">
+                                <a class="nav-link">@Html.ActionLink("Appointment", "Appointment", "Home")</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Contact","Contact","Home")</a>
+                            </li>
+                        </ul>
+                        <!-- login -->
+                        <a  class="login-button ml-lg-5 mt-lg-0 mt-4 mb-lg-0 mb-3" data-toggle="modal" data-target="#exampleModalCenter1">
+                            <i class="fas fa-sign-in-alt mr-2"></i>
+                            @Html.ActionLink("Login","Login","Home")
+                        </a>
+                        <!-- //login -->
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div>
+            @RenderBody()
+        </div>
+
+
+        <footer>
+            <div class="w3ls-footer-grids pt-sm-4 pt-3">
+                <div class="container py-xl-5 py-lg-3">
+                    <div class="row">
+                        <div class="col-md-4 w3l-footer">
+                            <h2 class="mb-sm-3 mb-2">
+                                <a href="#" class="text-white font-italic font-weight-bold">
+                                    <span>S</span>MD
+                                    <i class="fas fa-syringe ml-2"></i>
+                                </a>
+                            </h2>
+                            <p>
+                               A Provide free helth advisory.
+                            </p>
+                        </div>
+                        <div class="col-md-4 w3l-footer my-md-0 my-4">
+                            <h3 class="mb-sm-3 mb-2 text-white">Address</h3>
+                            <ul class="list-unstyled">
+                                <li>
+                                    <i class="fas fa-location-arrow float-left"></i>
+                                    <p class="ml-4">
+                                        Sector 05,
+                                        <span>Ahemadabad India,</span>INDIA.
+                                    </p>
+                                    <div class="clearfix"></div>
+                                </li>
+                                <li class="my-3">
+                                    <i class="fas fa-phone float-left"></i>
+                                    <p class="ml-4">+91 9998887776</p>
+                                    <div class="clearfix"></div>
+                                </li>
+                                <li>
+                                    <i class="far fa-envelope-open float-left"></i>
+                                    <a href="#" class="ml-3">smarthealthadvisory@gmail.com</a>
+                                    <div class="clearfix"></div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4 w3l-footer">
+                            <h3 class="mb-sm-3 mb-2 text-white">Quick Links</h3>
+                            <div class="nav-w3-l">
+                                <ul class="list-unstyled">
+                                    <li>
+                                        <a href="#">Home</a>
+                                    </li>
+                                    <li class="mt-2">
+                                        <a href="#">About Us</a>
+                                    </li>
+                                    <li class="mt-2">
+                                        <a href="#">Gallery</a>
+                                    </li>
+                                    <li class="mt-2">
+                                        <a href="#">Appointment</a>
+                                    </li>
+                                    <li class="mt-2">
+                                        <a href="#">Contact Us</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-top mt-5 pt-lg-4 pt-3 pb-lg-0 pb-3 text-center">
+                        <p class="copy-right-grids mt-lg-1">
+                            © 2022 Smart Health. All Rights Reserved | Developed by
+                            <a href="#" target="_blank">Jayesh Ahir</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- //footer -->
+        <!-- Js files -->
+        <!-- JavaScript -->
+        <script type="text/javascript" src="../Content/js/jquery-2.2.3.min.js"></script>
+        <!-- Default-JavaScript-File -->
+        <!-- banner slider -->
+        <script type="text/javascript" src="../Content/js/responsiveslides.min.js"></script>
+        <script type="text/javascript">
+            $(function () {
+                $("#slider4").responsiveSlides({
+                    auto: true,
+                    pager: true,
+                    nav: true,
+                    speed: 1000,
+                    namespace: "callbacks",
+                    before: function () {
+                        $('.events').append("<li>before event fired.</li>");
+                    },
+                    after: function () {
+                        $('.events').append("<li>after event fired.</li>");
+                    }
+                });
+            });
+        </script>
+        <!-- //banner slider -->
+        <!-- fixed navigation -->
+        <script type="text/javascript" src="../Content/js/fixed-nav.js"></script>
+        <!-- //fixed navigation -->
+        <!-- smooth scrolling -->
+        <script type="text/javascript" src="../Content/js/SmoothScroll.min.js"></script>
+        <!-- move-top -->
+        <script type="text/javascript" src="../Content/js/move-top.js"></script>
+        <!-- easing -->
+        <script type="text/javascript" src="../Content/js/easing.js"></script>
+        <!--  necessary snippets for few javascript files -->
+        <script type="text/javascript" src="../Content/js/medic.js"></script>
+
+        <script type="text/javascript" src="../Content/js/bootstrap.js"></script>
+        <!-- Necessary-JavaScript-File-For-Bootstrap -->
+
+</body>
+</html>
